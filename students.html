@@ -24,7 +24,7 @@ a.top{float:right}nav a:hover{color:white;background:#2563eb}
 @media(max-width:640px){main{padding:12px}header,section{padding:17px}nav{position:static}h1{font-size:28px}section p{display:block}strong{margin-right:8px}}
 @media print{@page{size:A4;margin:16mm}body,header{color:#171c33;background:white}header{padding:0;border:0}header b{color:#1d4ed8}nav,.top,.practice{display:none}section{break-before:page;border:none;padding:0}h2{display:none}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:11pt}aside{height:90px;border-bottom:1px solid #ccc}}
 </style><main id="start">
-<header><b>VPyLab　/　고등학교 정보</b><h1>VPyTest · 공개 문제 50</h1><p>한 줄을 짚고 설명한 뒤, 값을 바꾸기 전에 결과를 예측하세요. 실행해 본 다음 생각이 달라졌다면 그 이유를 적어 보세요.</p><p>읽기 10점 · 쓰기 20점　각각 교사가 인정한 최고 레벨에 2점과 4점을 곱합니다.</p></header>
+<header><b>VPyLab　/　고등학교 정보</b><h1>VPyTest · 공개 문제 50</h1><p>한 줄을 짚고 설명한 뒤, 값을 바꾸기 전에 결과를 예측하세요. 예측과 달라도 괜찮습니다. 어떤 단서로 생각을 고쳤나요? 마지막에는 내 코드가 틀렸다면 그 차이가 드러날 입력을 찾아보세요.</p><p>읽기 10점 · 쓰기 20점　각각 교사가 인정한 최고 레벨에 2점과 4점을 곱합니다.</p></header>
 <nav><a href="#L1">L1 순차 구조</a><a href="#L2">L2 조건문</a><a href="#L3">L3 반복문과 조건문</a><a href="#L4">L4 사용자 정의 함수</a><a href="#L5">L5 리스트와 정렬·탐색</a></nav>
 <p>각 문제의 ‘VPyTest에서 풀기’를 누르면 새 탭에서 원본 코드와 실행 결과가 열립니다. 구술에서는 선택한 레벨에서 교사가 추첨한 작품으로 연습하고, 달라진 조건과 목표로 다시 도전합니다. 이 자료에는 기본 문제와 연습 과제만 담았습니다.</p>
 <h2 id="L1">L1　순차 구조</h2>
@@ -35,11 +35,12 @@ scene.range = 5
 r = 1
 sphere(radius=r, color=color.orange)
 sphere(pos=vec(3,0,0), radius=r/2, color=color.cyan)</pre>
-          <p><strong>읽기</strong><span>두 구의 반지름을 각각 어떻게 구하나요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>r = 1.5</code>로 바꾼다고 생각하세요. r이 바뀌면 달의 반지름은 몇 배가 되나요?</span></p>
+          <p><strong>읽기</strong><span>행성과 달의 반지름은 각각 얼마인가요? 두 크기를 연결하는 식을 찾아보세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>r = 1.5</code>로 바꾼다고 생각하세요. 두 반지름과 달의 중심 좌표를 예측하세요. 크기의 비도 달라지나요?</span></p>
+          <p><strong>관찰</strong><span>장면에서 확인한 변화와 그대로인 속성을 구별하세요. 어느 계산을 다시 확인했나요?</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 달의 반지름을 행성의 4분의 1로 만드세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L1-01" aria-label="L1-01 달과 행성 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　r=4로 바꿔도 달과 행성의 반지름 비가 유지되나요?</aside></section>
 <section id="L1-02"><a class="top" href="#start">처음으로 ↑</a>
           <small>L1-02　·　순차 구조</small><h3>두 번의 이동</h3>
           <pre>from vpython import *
@@ -48,11 +49,12 @@ x = -3
 x = x + 4
 x = x * 2
 sphere(pos=vec(x,0,0), color=color.cyan)</pre>
-          <p><strong>읽기</strong><span>x가 바뀌는 순서와 최종 위치를 설명하세요.</span></p>
-          <p><strong>예측</strong><span>4줄을 <code>x = x + 3</code>로 바꾼다고 생각하세요. 덧셈과 곱셈 순서를 뒤집으면 어디에 놓일까요?</span></p>
+          <p><strong>읽기</strong><span>처음 x부터 공의 최종 위치까지 값이 바뀌는 순서를 적어 보세요.</span></p>
+          <p><strong>예측</strong><span>4줄을 <code>x = x + 3</code>로 바꾼다고 생각하세요. 덧셈 직후와 곱셈 직후의 x는 얼마일까요? 공은 원점 기준 어디에 놓일까요?</span></p>
+          <p><strong>관찰</strong><span>장면에서 확인한 변화와 그대로인 속성을 구별하세요. 어느 계산을 다시 확인했나요?</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 마지막에 x를 1 줄이세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L1-02" aria-label="L1-02 두 번의 이동 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　처음 x를 0으로 두고 곱하기 전과 후 중 언제 1을 빼야 하는지 확인하세요.</aside></section>
 <section id="L1-03"><a class="top" href="#start">처음으로 ↑</a>
           <small>L1-03　·　순차 구조</small><h3>상자 위의 공</h3>
           <pre>from vpython import *
@@ -60,11 +62,12 @@ scene.range = 5
 h = 2
 box(pos=vec(0,h/2,0), size=vec(4,h,1), color=color.blue)
 sphere(pos=vec(0,h+0.5,0), radius=0.5, color=color.yellow)</pre>
-          <p><strong>읽기</strong><span>상자 중심과 꼭대기의 높이가 왜 다른가요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>h = 3</code>로 바꾼다고 생각하세요. 높이를 바꾸면 공과 상자가 떨어질까요?</span></p>
+          <p><strong>읽기</strong><span>상자의 밑면과 윗면은 각각 어디인가요? 공이 닿는지 어떻게 알 수 있나요?</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>h = 3</code>로 바꾼다고 생각하세요. 공의 중심과 상자 꼭대기를 예측하세요. 공 아래에 틈이 생길까요?</span></p>
+          <p><strong>관찰</strong><span>장면에서 확인한 변화와 그대로인 속성을 구별하세요. 어느 계산을 다시 확인했나요?</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 공을 꼭대기에서 1만큼 띄우세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L1-03" aria-label="L1-03 상자 위의 공 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　h=4일 때 공의 아랫점에서 상자 윗면까지의 간격을 재보세요.</aside></section>
 <section id="L1-04"><a class="top" href="#start">처음으로 ↑</a>
           <small>L1-04　·　순차 구조</small><h3>두 음의 간격</h3>
           <pre>from vpython import *
@@ -75,11 +78,12 @@ sound(f, 0.3)
 sleep(0.45)
 sound(f*2, 0.3)
 sleep(0.45)</pre>
-          <p><strong>읽기</strong><span>두 번째 음의 높이와 길이는 첫 음과 어떻게 다른가요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>f = 440</code>로 바꾼다고 생각하세요. 처음 음을 바꾸면 두 번째 음도 바뀌나요?</span></p>
+          <p><strong>읽기</strong><span>첫 음과 둘째 음의 주파수와 길이를 코드에서 찾아 비교하세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>f = 440</code>로 바꾼다고 생각하세요. 두 음은 각각 몇 Hz가 될까요? 길이와 시작 간격도 바뀔까요?</span></p>
+          <p><strong>관찰</strong><span>장면에서 확인한 변화와 그대로인 속성을 구별하세요. 어느 계산을 다시 확인했나요?</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 두 음을 같은 높이로 만드세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L1-04" aria-label="L1-04 두 음의 간격 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　f=550에서도 두 음이 같은지 확인하고, 음 사이의 쉼은 얼마나 되는지 설명하세요.</aside></section>
 <section id="L1-05"><a class="top" href="#start">처음으로 ↑</a>
           <small>L1-05　·　순차 구조</small><h3>좌우 거울</h3>
           <pre>from vpython import *
@@ -87,11 +91,12 @@ scene.range = 5
 x = 2
 sphere(pos=vec(x,1,0), color=color.cyan)
 sphere(pos=vec(-x,1,0), color=color.magenta)</pre>
-          <p><strong>읽기</strong><span>두 구의 중심 사이 거리는 얼마인가요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>x = 3</code>로 바꾼다고 생각하세요. x의 부호가 바뀌면 위치와 색 중 무엇이 달라질까요?</span></p>
+          <p><strong>읽기</strong><span>하늘색과 보라색 구의 중심 좌표를 읽고 둘 사이 거리를 구하세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>x = 3</code>로 바꾼다고 생각하세요. 두 구의 좌우 순서와 중심 사이 거리를 각각 예측하세요.</span></p>
+          <p><strong>관찰</strong><span>장면에서 확인한 변화와 그대로인 속성을 구별하세요. 어느 계산을 다시 확인했나요?</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 보라색 구만 아래로 2만큼 옮기세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L1-05" aria-label="L1-05 좌우 거울 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　x=-3에서도 보라색 구만 아래로 이동했나요? 두 중심의 y값을 읽으세요.</aside></section>
 <section id="L1-06"><a class="top" href="#start">처음으로 ↑</a>
           <small>L1-06　·　순차 구조</small><h3>색 섞기</h3>
           <pre>from vpython import *
@@ -99,11 +104,12 @@ scene.range = 5
 g = 0.5
 paint = vec(1,g,0)
 box(size=vec(4,3,1), color=paint)</pre>
-          <p><strong>읽기</strong><span>세 색 성분 중 변수에 따라 바뀌는 것은 무엇인가요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>g = 1</code>로 바꾼다고 생각하세요. g를 양 끝값으로 정하면 어떤 색에 가까워지나요?</span></p>
+          <p><strong>읽기</strong><span>paint의 세 숫자를 순서대로 읽고 g가 어느 색 성분인지 설명하세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>g = 1</code>로 바꾼다고 생각하세요. 바뀐 RGB 세 수를 말하세요. 초록 성분은 어떻게 달라지나요?</span></p>
+          <p><strong>관찰</strong><span>장면에서 확인한 변화와 그대로인 속성을 구별하세요. 어느 계산을 다시 확인했나요?</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 빨강 성분을 0으로 만드세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L1-06" aria-label="L1-06 색 섞기 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　g=0과 g=1에서 각각 어느 성분이 남는지 확인하세요.</aside></section>
 <section id="L1-07"><a class="top" href="#start">처음으로 ↑</a>
           <small>L1-07　·　순차 구조</small><h3>깃발의 끝</h3>
           <pre>from vpython import *
@@ -111,11 +117,12 @@ scene.range = 5
 w = 4
 arrow(pos=vec(-2,0,0),axis=vec(w,0,0),color=color.orange)
 sphere(pos=vec(w-2,0,0), radius=0.35,color=color.cyan)</pre>
-          <p><strong>읽기</strong><span>화살표 끝과 구의 중심이 겹치는 까닭은 무엇인가요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>w = 2</code>로 바꾼다고 생각하세요. 화살표의 길이가 바뀌면 구의 중심은 어떻게 될까요?</span></p>
+          <p><strong>읽기</strong><span>화살표의 시작점에서 끝점을 계산하고 구의 중심과 비교하세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>w = 2</code>로 바꾼다고 생각하세요. 끝점과 구 중심의 x좌표는 각각 얼마가 될까요? 둘의 관계도 말하세요.</span></p>
+          <p><strong>관찰</strong><span>장면에서 확인한 변화와 그대로인 속성을 구별하세요. 어느 계산을 다시 확인했나요?</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 구를 화살표 끝보다 1만큼 오른쪽으로 옮기세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L1-07" aria-label="L1-07 깃발의 끝 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　w=6과 w=1에서 구의 중심과 화살표 끝의 x좌표 차를 비교하세요.</aside></section>
 <section id="L1-08"><a class="top" href="#start">처음으로 ↑</a>
           <small>L1-08　·　순차 구조</small><h3>책 두 권</h3>
           <pre>from vpython import *
@@ -124,11 +131,12 @@ a = 1
 b = 2
 box(size=vec(4,a,2),color=color.red)
 box(pos=vec(0,a/2+b/2,0),size=vec(3,b,2),color=color.cyan)</pre>
-          <p><strong>읽기</strong><span>두 상자의 중심 간격은 어떻게 정해지나요?</span></p>
-          <p><strong>예측</strong><span>4줄을 <code>b = 3</code>로 바꾼다고 생각하세요. 위 상자가 두꺼워지면 중심은 얼마나 올라가나요?</span></p>
+          <p><strong>읽기</strong><span>두 상자의 중심 간격은 얼마인가요? 두께의 절반씩 더하는 이유를 설명하세요.</span></p>
+          <p><strong>예측</strong><span>4줄을 <code>b = 3</code>로 바꾼다고 생각하세요. 위 상자 중심의 높이는 얼마나 변할까요? 두 상자가 계속 닿을까요?</span></p>
+          <p><strong>관찰</strong><span>장면에서 확인한 변화와 그대로인 속성을 구별하세요. 어느 계산을 다시 확인했나요?</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 두 상자 사이를 0.5 띄우세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L1-08" aria-label="L1-08 책 두 권 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　a=2, b=4일 때 위 중심을 먼저 구하고 두 면 사이 간격을 확인하세요.</aside></section>
 <section id="L1-09"><a class="top" href="#start">처음으로 ↑</a>
           <small>L1-09　·　순차 구조</small><h3>바통 넘기기</h3>
           <pre>from vpython import *
@@ -139,11 +147,12 @@ temp = x
 x = y
 y = temp
 sphere(pos=vec(x,y,0),color=color.yellow)</pre>
-          <p><strong>읽기</strong><span>temp는 어느 시점의 값을 보관하나요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>x = -3</code>로 바꾼다고 생각하세요. 마지막에 temp 대신 x를 쓰면 위치는 어떻게 될까요?</span></p>
+          <p><strong>읽기</strong><span>temp에 어떤 값이 남나요? 마지막 x와 y를 공의 위치와 연결하세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>x = -3</code>로 바꾼다고 생각하세요. 교환이 끝난 좌표를 예측하고 어느 축이 달라졌는지 설명하세요.</span></p>
+          <p><strong>관찰</strong><span>장면에서 확인한 변화와 그대로인 속성을 구별하세요. 어느 계산을 다시 확인했나요?</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 교환한 뒤 y에 2를 더하세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L1-09" aria-label="L1-09 바통 넘기기 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　처음 x=3, y=-1일 때 교환 전과 후에 y에 2를 더한 결과를 비교하세요.</aside></section>
 <section id="L1-10"><a class="top" href="#start">처음으로 ↑</a>
           <small>L1-10　·　순차 구조</small><h3>박자와 빛</h3>
           <pre>from vpython import *
@@ -154,11 +163,12 @@ a.emissive = True
 sound(440,t)
 sleep(t)
 a.emissive = False</pre>
-          <p><strong>읽기</strong><span>빛이 켜지고 꺼지는 순서를 소리와 연결해 보세요.</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>t = 0.8</code>로 바꾼다고 생각하세요. t를 늘리면 어떤 두 시간이 함께 늘어나나요?</span></p>
+          <p><strong>읽기</strong><span>소리가 나는 시간과 빛이 켜져 있는 시간을 코드에서 각각 찾아보세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>t = 0.8</code>로 바꾼다고 생각하세요. 소리 길이와 빛이 켜진 시간은 각각 몇 초가 될까요? 음높이도 달라질까요?</span></p>
+          <p><strong>관찰</strong><span>장면에서 확인한 변화와 그대로인 속성을 구별하세요. 어느 계산을 다시 확인했나요?</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 소리는 유지하고 빛만 두 배 오래 켜세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L1-10" aria-label="L1-10 박자와 빛 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　t=0.5일 때 소리가 끝나는 시점과 빛이 꺼지는 시점을 나란히 적으세요.</aside></section>
 <h2 id="L2">L2　조건문</h2>
 <section id="L2-01"><a class="top" href="#start">처음으로 ↑</a>
           <small>L2-01　·　조건문</small><h3>온도 경보</h3>
@@ -170,11 +180,12 @@ if temp &gt;= 25:
 else:
     paint = color.cyan
 sphere(radius=1.6, color=paint)</pre>
-          <p><strong>읽기</strong><span>기온이 25도 이상일 때와 아닐 때 어떤 색이 되나요? 지금은 어느 쪽인가요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>temp = 24</code>로 바꾼다고 생각하세요. temp 값이 달라지면 조건의 참과 거짓, 색이 어떻게 달라지나요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 주황색이 되는 조건을 temp &gt; 25 로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>현재 기온(temp = 25)에서 조건식 temp &gt;= 25의 참과 거짓을 판단하세요. 실행되는 대입문과 구의 색을 짝지어 말해 보세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>temp = 24</code>로 바꾼다고 생각하세요. 새 기온에서 조건식 temp &gt;= 25의 결과는 무엇일까요? 구의 색과 실행될 대입문을 함께 예측하세요.</span></p>
+          <p><strong>관찰</strong><span>실험에서 본 색을 만드는 줄을 짚고 temp &gt;= 25의 판단이 예측과 맞았는지 설명하세요.</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 조건식만 고쳐 25도를 초과할 때만 주황색으로 표시하세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L2-01" aria-label="L2-01 온도 경보 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　temp = 25인 경우와 temp = 26인 경우를 비교하세요. 수정한 조건이 두 색을 모두 만드는지 확인하세요.</aside></section>
 <section id="L2-02"><a class="top" href="#start">처음으로 ↑</a>
           <small>L2-02　·　조건문</small><h3>놀이기구 키 제한</h3>
           <pre>from vpython import *
@@ -185,11 +196,12 @@ if height &gt;= 140:
 else:
     paint = color.cyan
 sphere(radius=1.6, color=paint)</pre>
-          <p><strong>읽기</strong><span>키가 140 이상일 때와 아닐 때 어떤 색이 되나요? 지금은 어느 쪽인가요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>height = 140</code>로 바꾼다고 생각하세요. height 값이 달라지면 조건의 참과 거짓, 색이 어떻게 달라지나요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 주황색이 되는 조건을 height &lt; 140 로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>현재 키(height = 139)에서 조건식 height &gt;= 140의 참과 거짓을 판단하세요. 실행되는 대입문과 구의 색을 짝지어 말해 보세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>height = 140</code>로 바꾼다고 생각하세요. 새 키에서 조건식 height &gt;= 140의 결과는 무엇일까요? 구의 색과 실행될 대입문을 함께 예측하세요.</span></p>
+          <p><strong>관찰</strong><span>실험에서 본 색을 만드는 줄을 짚고 height &gt;= 140의 판단이 예측과 맞았는지 설명하세요.</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 조건식만 고쳐 키가 140cm 미만일 때만 주황색으로 표시하세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L2-02" aria-label="L2-02 놀이기구 키 제한 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　height = 139인 경우와 height = 140인 경우를 비교하세요. 수정한 조건이 두 색을 모두 만드는지 확인하세요.</aside></section>
 <section id="L2-03"><a class="top" href="#start">처음으로 ↑</a>
           <small>L2-03　·　조건문</small><h3>야간 조명</h3>
           <pre>from vpython import *
@@ -200,11 +212,12 @@ if hour &gt;= 18:
 else:
     paint = color.cyan
 sphere(radius=1.6, color=paint)</pre>
-          <p><strong>읽기</strong><span>시각이 18시 이상일 때와 아닐 때 어떤 색이 되나요? 지금은 어느 쪽인가요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>hour = 16</code>로 바꾼다고 생각하세요. hour 값이 달라지면 조건의 참과 거짓, 색이 어떻게 달라지나요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 주황색이 되는 조건을 hour &lt; 18 로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>현재 시각(hour = 18)에서 조건식 hour &gt;= 18의 참과 거짓을 판단하세요. 실행되는 대입문과 구의 색을 짝지어 말해 보세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>hour = 16</code>로 바꾼다고 생각하세요. 새 시각에서 조건식 hour &gt;= 18의 결과는 무엇일까요? 구의 색과 실행될 대입문을 함께 예측하세요.</span></p>
+          <p><strong>관찰</strong><span>실험에서 본 색을 만드는 줄을 짚고 hour &gt;= 18의 판단이 예측과 맞았는지 설명하세요.</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 조건식만 고쳐 18시 이전일 때만 주황색으로 표시하세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L2-03" aria-label="L2-03 야간 조명 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　hour = 17인 경우와 hour = 18인 경우를 비교하세요. 수정한 조건이 두 색을 모두 만드는지 확인하세요.</aside></section>
 <section id="L2-04"><a class="top" href="#start">처음으로 ↑</a>
           <small>L2-04　·　조건문</small><h3>짝수 램프</h3>
           <pre>from vpython import *
@@ -215,11 +228,12 @@ if n % 2 == 0:
 else:
     paint = color.cyan
 sphere(radius=1.6, color=paint)</pre>
-          <p><strong>읽기</strong><span>수가 짝수일 때와 아닐 때 어떤 색이 되나요? 지금은 어느 쪽인가요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>n = 7</code>로 바꾼다고 생각하세요. n 값이 달라지면 조건의 참과 거짓, 색이 어떻게 달라지나요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 주황색이 되는 조건을 n % 2 != 0 로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>현재 정수(n = 6)에서 조건식 n % 2 == 0의 참과 거짓을 판단하세요. 실행되는 대입문과 구의 색을 짝지어 말해 보세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>n = 7</code>로 바꾼다고 생각하세요. 새 정수에서 조건식 n % 2 == 0의 결과는 무엇일까요? 구의 색과 실행될 대입문을 함께 예측하세요.</span></p>
+          <p><strong>관찰</strong><span>실험에서 본 색을 만드는 줄을 짚고 n % 2 == 0의 판단이 예측과 맞았는지 설명하세요.</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 조건식만 고쳐 홀수일 때만 주황색으로 표시하세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L2-04" aria-label="L2-04 짝수 램프 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　n = 0인 경우와 n = 1인 경우를 비교하세요. 수정한 조건이 두 색을 모두 만드는지 확인하세요.</aside></section>
 <section id="L2-05"><a class="top" href="#start">처음으로 ↑</a>
           <small>L2-05　·　조건문</small><h3>배터리 경고</h3>
           <pre>from vpython import *
@@ -230,11 +244,12 @@ if power &lt;= 20:
 else:
     paint = color.cyan
 sphere(radius=1.6, color=paint)</pre>
-          <p><strong>읽기</strong><span>잔량이 20 이하일 때와 아닐 때 어떤 색이 되나요? 지금은 어느 쪽인가요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>power = 21</code>로 바꾼다고 생각하세요. power 값이 달라지면 조건의 참과 거짓, 색이 어떻게 달라지나요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 주황색이 되는 조건을 power &lt; 20 로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>현재 배터리 잔량(power = 20)에서 조건식 power &lt;= 20의 참과 거짓을 판단하세요. 실행되는 대입문과 구의 색을 짝지어 말해 보세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>power = 21</code>로 바꾼다고 생각하세요. 새 배터리 잔량에서 조건식 power &lt;= 20의 결과는 무엇일까요? 구의 색과 실행될 대입문을 함께 예측하세요.</span></p>
+          <p><strong>관찰</strong><span>실험에서 본 색을 만드는 줄을 짚고 power &lt;= 20의 판단이 예측과 맞았는지 설명하세요.</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 조건식만 고쳐 잔량이 20 미만일 때만 주황색으로 표시하세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L2-05" aria-label="L2-05 배터리 경고 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　power = 19인 경우와 power = 20인 경우를 비교하세요. 수정한 조건이 두 색을 모두 만드는지 확인하세요.</aside></section>
 <section id="L2-06"><a class="top" href="#start">처음으로 ↑</a>
           <small>L2-06　·　조건문</small><h3>중심 구역</h3>
           <pre>from vpython import *
@@ -245,11 +260,12 @@ if x &lt;= 2:
 else:
     paint = color.cyan
 sphere(radius=1.6, color=paint)</pre>
-          <p><strong>읽기</strong><span>좌표가 2 이하일 때와 아닐 때 어떤 색이 되나요? 지금은 어느 쪽인가요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>x = 4</code>로 바꾼다고 생각하세요. x 값이 달라지면 조건의 참과 거짓, 색이 어떻게 달라지나요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 주황색이 되는 조건을 x &lt; 1 로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>현재 가로 좌표(x = 1)에서 조건식 x &lt;= 2의 참과 거짓을 판단하세요. 실행되는 대입문과 구의 색을 짝지어 말해 보세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>x = 4</code>로 바꾼다고 생각하세요. 새 가로 좌표에서 조건식 x &lt;= 2의 결과는 무엇일까요? 구의 색과 실행될 대입문을 함께 예측하세요.</span></p>
+          <p><strong>관찰</strong><span>실험에서 본 색을 만드는 줄을 짚고 x &lt;= 2의 판단이 예측과 맞았는지 설명하세요.</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 조건식만 고쳐 x가 1보다 작을 때만 주황색으로 표시하세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L2-06" aria-label="L2-06 중심 구역 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　x = 0인 경우와 x = 1인 경우를 비교하세요. 수정한 조건이 두 색을 모두 만드는지 확인하세요.</aside></section>
 <section id="L2-07"><a class="top" href="#start">처음으로 ↑</a>
           <small>L2-07　·　조건문</small><h3>쿠폰 발행</h3>
           <pre>from vpython import *
@@ -260,11 +276,12 @@ if total &gt;= 10000:
 else:
     paint = color.cyan
 sphere(radius=1.6, color=paint)</pre>
-          <p><strong>읽기</strong><span>합계가 만 원 이상일 때와 아닐 때 어떤 색이 되나요? 지금은 어느 쪽인가요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>total = 10000</code>로 바꾼다고 생각하세요. total 값이 달라지면 조건의 참과 거짓, 색이 어떻게 달라지나요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 주황색이 되는 조건을 total &lt; 10000 로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>현재 결제액(total = 9900)에서 조건식 total &gt;= 10000의 참과 거짓을 판단하세요. 실행되는 대입문과 구의 색을 짝지어 말해 보세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>total = 10000</code>로 바꾼다고 생각하세요. 새 결제액에서 조건식 total &gt;= 10000의 결과는 무엇일까요? 구의 색과 실행될 대입문을 함께 예측하세요.</span></p>
+          <p><strong>관찰</strong><span>실험에서 본 색을 만드는 줄을 짚고 total &gt;= 10000의 판단이 예측과 맞았는지 설명하세요.</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 조건식만 고쳐 결제액이 10000원 미만일 때만 주황색으로 표시하세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L2-07" aria-label="L2-07 쿠폰 발행 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　total = 9999인 경우와 total = 10000인 경우를 비교하세요. 수정한 조건이 두 색을 모두 만드는지 확인하세요.</aside></section>
 <section id="L2-08"><a class="top" href="#start">처음으로 ↑</a>
           <small>L2-08　·　조건문</small><h3>빙점 표시</h3>
           <pre>from vpython import *
@@ -275,11 +292,12 @@ if temp &lt;= 0:
 else:
     paint = color.cyan
 sphere(radius=1.6, color=paint)</pre>
-          <p><strong>읽기</strong><span>온도가 0도 이하일 때와 아닐 때 어떤 색이 되나요? 지금은 어느 쪽인가요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>temp = 1</code>로 바꾼다고 생각하세요. temp 값이 달라지면 조건의 참과 거짓, 색이 어떻게 달라지나요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 주황색이 되는 조건을 temp &gt; 0 로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>현재 온도(temp = 0)에서 조건식 temp &lt;= 0의 참과 거짓을 판단하세요. 실행되는 대입문과 구의 색을 짝지어 말해 보세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>temp = 1</code>로 바꾼다고 생각하세요. 새 온도에서 조건식 temp &lt;= 0의 결과는 무엇일까요? 구의 색과 실행될 대입문을 함께 예측하세요.</span></p>
+          <p><strong>관찰</strong><span>실험에서 본 색을 만드는 줄을 짚고 temp &lt;= 0의 판단이 예측과 맞았는지 설명하세요.</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 조건식만 고쳐 0도보다 높을 때만 주황색으로 표시하세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L2-08" aria-label="L2-08 빙점 표시 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　temp = 0인 경우와 temp = 1인 경우를 비교하세요. 수정한 조건이 두 색을 모두 만드는지 확인하세요.</aside></section>
 <section id="L2-09"><a class="top" href="#start">처음으로 ↑</a>
           <small>L2-09　·　조건문</small><h3>세 박자</h3>
           <pre>from vpython import *
@@ -290,11 +308,12 @@ if beat % 3 == 0:
 else:
     paint = color.cyan
 sphere(radius=1.6, color=paint)</pre>
-          <p><strong>읽기</strong><span>박자가 3의 배수일 때와 아닐 때 어떤 색이 되나요? 지금은 어느 쪽인가요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>beat = 8</code>로 바꾼다고 생각하세요. beat 값이 달라지면 조건의 참과 거짓, 색이 어떻게 달라지나요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 주황색이 되는 조건을 beat % 3 != 0 로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>현재 박자 번호(beat = 9)에서 조건식 beat % 3 == 0의 참과 거짓을 판단하세요. 실행되는 대입문과 구의 색을 짝지어 말해 보세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>beat = 8</code>로 바꾼다고 생각하세요. 새 박자 번호에서 조건식 beat % 3 == 0의 결과는 무엇일까요? 구의 색과 실행될 대입문을 함께 예측하세요.</span></p>
+          <p><strong>관찰</strong><span>실험에서 본 색을 만드는 줄을 짚고 beat % 3 == 0의 판단이 예측과 맞았는지 설명하세요.</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 조건식만 고쳐 박자 번호가 3의 배수가 아닐 때만 주황색으로 표시하세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L2-09" aria-label="L2-09 세 박자 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　beat = 3인 경우와 beat = 4인 경우를 비교하세요. 수정한 조건이 두 색을 모두 만드는지 확인하세요.</aside></section>
 <section id="L2-10"><a class="top" href="#start">처음으로 ↑</a>
           <small>L2-10　·　조건문</small><h3>정확한 암호</h3>
           <pre>from vpython import *
@@ -305,11 +324,12 @@ if key == 42:
 else:
     paint = color.cyan
 sphere(radius=1.6, color=paint)</pre>
-          <p><strong>읽기</strong><span>입력값이 42일 때와 아닐 때 어떤 색이 되나요? 지금은 어느 쪽인가요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>key = 41</code>로 바꾼다고 생각하세요. key 값이 달라지면 조건의 참과 거짓, 색이 어떻게 달라지나요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 주황색이 되는 조건을 key != 42 로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>현재 입력 번호(key = 42)에서 조건식 key == 42의 참과 거짓을 판단하세요. 실행되는 대입문과 구의 색을 짝지어 말해 보세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>key = 41</code>로 바꾼다고 생각하세요. 새 입력 번호에서 조건식 key == 42의 결과는 무엇일까요? 구의 색과 실행될 대입문을 함께 예측하세요.</span></p>
+          <p><strong>관찰</strong><span>실험에서 본 색을 만드는 줄을 짚고 key == 42의 판단이 예측과 맞았는지 설명하세요.</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 조건식만 고쳐 42 이외의 값일 때만 주황색으로 표시하세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L2-10" aria-label="L2-10 정확한 암호 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　key = 42인 경우와 key = 43인 경우를 비교하세요. 수정한 조건이 두 색을 모두 만드는지 확인하세요.</aside></section>
 <h2 id="L3">L3　반복문과 조건문</h2>
 <section id="L3-01"><a class="top" href="#start">처음으로 ↑</a>
           <small>L3-01　·　반복문과 조건문</small><h3>번갈아 켜지는 등</h3>
@@ -322,11 +342,12 @@ for i in range(n):
     else:
         paint = color.blue
     sphere(pos=vec(i-3,0,0), radius=0.4, color=paint)</pre>
-          <p><strong>읽기</strong><span>0번부터 시작합니다. 어떤 번호가 노란색이 되는지 반복 순서대로 짚어 보세요.</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 구의 수와 노란색 번호가 어떻게 달라질까요?</span></p>
+          <p><strong>읽기</strong><span>노란 등은 켜짐, 파란 등은 꺼짐입니다. 0번부터 마지막까지 i % 2 == 0의 참과 거짓을 판단하세요. 노란 구의 번호를 나열하고 그중 하나의 x좌표도 말하세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 마지막 i와 노란 구의 번호를 예측하세요. 원본보다 노란 구가 몇 개 늘거나 줄까요?</span></p>
+          <p><strong>관찰</strong><span>예측과 대조해 마지막 두 칸의 번호와 색을 설명하세요. 번호와 화면의 x좌표도 구별하세요.</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 홀수 번호만 노란색이 되도록 반복 안의 조건을 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L3-01" aria-label="L3-01 번갈아 켜지는 등 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　n=5에서도 0번이 꺼지고 마지막 켜진 번호가 홀수인가요?</aside></section>
 <section id="L3-02"><a class="top" href="#start">처음으로 ↑</a>
           <small>L3-02　·　반복문과 조건문</small><h3>양 끝의 문</h3>
           <pre>from vpython import *
@@ -338,11 +359,12 @@ for i in range(n):
     else:
         paint = color.blue
     sphere(pos=vec(i-3,0,0), radius=0.4, color=paint)</pre>
-          <p><strong>읽기</strong><span>0번부터 시작합니다. 어떤 번호가 노란색이 되는지 반복 순서대로 짚어 보세요.</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 구의 수와 노란색 번호가 어떻게 달라질까요?</span></p>
+          <p><strong>읽기</strong><span>노란 등은 켜짐, 파란 등은 꺼짐입니다. 0번부터 마지막까지 i == 0 or i == n-1의 참과 거짓을 판단하세요. 노란 구의 번호를 나열하고 그중 하나의 x좌표도 말하세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 마지막 i와 노란 구의 번호를 예측하세요. 원본보다 노란 구가 몇 개 늘거나 줄까요?</span></p>
+          <p><strong>관찰</strong><span>예측과 대조해 마지막 두 칸의 번호와 색을 설명하세요. 번호와 화면의 x좌표도 구별하세요.</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 첫 번째만 노란색이 되도록 반복 안의 조건을 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L3-02" aria-label="L3-02 양 끝의 문 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　n=1과 n=4에서 켜지는 번호를 비교하세요. 첫 칸은 늘 켜지나요?</aside></section>
 <section id="L3-03"><a class="top" href="#start">처음으로 ↑</a>
           <small>L3-03　·　반복문과 조건문</small><h3>계단의 경계</h3>
           <pre>from vpython import *
@@ -354,11 +376,12 @@ for i in range(n):
     else:
         paint = color.blue
     sphere(pos=vec(i-3,0,0), radius=0.4, color=paint)</pre>
-          <p><strong>읽기</strong><span>0번부터 시작합니다. 어떤 번호가 노란색이 되는지 반복 순서대로 짚어 보세요.</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 구의 수와 노란색 번호가 어떻게 달라질까요?</span></p>
+          <p><strong>읽기</strong><span>노란 등은 켜짐, 파란 등은 꺼짐입니다. 0번부터 마지막까지 i &lt; 3의 참과 거짓을 판단하세요. 노란 구의 번호를 나열하고 그중 하나의 x좌표도 말하세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 마지막 i와 노란 구의 번호를 예측하세요. 원본보다 노란 구가 몇 개 늘거나 줄까요?</span></p>
+          <p><strong>관찰</strong><span>예측과 대조해 마지막 두 칸의 번호와 색을 설명하세요. 번호와 화면의 x좌표도 구별하세요.</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 4보다 작은 번호만 노란색이 되도록 반복 안의 조건을 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L3-03" aria-label="L3-03 계단의 경계 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　n=3과 n=5 중 어느 쪽이 이전 조건과 수정 조건을 구별해 주나요?</aside></section>
 <section id="L3-04"><a class="top" href="#start">처음으로 ↑</a>
           <small>L3-04　·　반복문과 조건문</small><h3>세 칸 박자</h3>
           <pre>from vpython import *
@@ -370,11 +393,12 @@ for i in range(n):
     else:
         paint = color.blue
     sphere(pos=vec(i-3,0,0), radius=0.4, color=paint)</pre>
-          <p><strong>읽기</strong><span>0번부터 시작합니다. 어떤 번호가 노란색이 되는지 반복 순서대로 짚어 보세요.</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 구의 수와 노란색 번호가 어떻게 달라질까요?</span></p>
+          <p><strong>읽기</strong><span>노란 등은 켜짐, 파란 등은 꺼짐입니다. 0번부터 마지막까지 i % 3 == 1의 참과 거짓을 판단하세요. 노란 구의 번호를 나열하고 그중 하나의 x좌표도 말하세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 마지막 i와 노란 구의 번호를 예측하세요. 원본보다 노란 구가 몇 개 늘거나 줄까요?</span></p>
+          <p><strong>관찰</strong><span>예측과 대조해 마지막 두 칸의 번호와 색을 설명하세요. 번호와 화면의 x좌표도 구별하세요.</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 3으로 나눈 나머지가 2인 번호만 노란색이 되도록 반복 안의 조건을 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L3-04" aria-label="L3-04 세 칸 박자 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　n=9에서 세 묶음의 마지막 칸이 모두 켜지나요?</aside></section>
 <section id="L3-05"><a class="top" href="#start">처음으로 ↑</a>
           <small>L3-05　·　반복문과 조건문</small><h3>가운데 등대</h3>
           <pre>from vpython import *
@@ -386,11 +410,12 @@ for i in range(n):
     else:
         paint = color.blue
     sphere(pos=vec(i-3,0,0), radius=0.4, color=paint)</pre>
-          <p><strong>읽기</strong><span>0번부터 시작합니다. 어떤 번호가 노란색이 되는지 반복 순서대로 짚어 보세요.</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 구의 수와 노란색 번호가 어떻게 달라질까요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 가운데 번호보다 작은 번호만 노란색이 되도록 반복 안의 조건을 고치세요.</span></p>
+          <p><strong>읽기</strong><span>노란 등은 켜짐, 파란 등은 꺼짐입니다. 0번부터 마지막까지 i == n//2의 참과 거짓을 판단하세요. 노란 구의 번호를 나열하고 그중 하나의 x좌표도 말하세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 마지막 i와 노란 구의 번호를 예측하세요. 원본보다 노란 구가 몇 개 늘거나 줄까요?</span></p>
+          <p><strong>관찰</strong><span>예측과 대조해 마지막 두 칸의 번호와 색을 설명하세요. 번호와 화면의 x좌표도 구별하세요.</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. n // 2보다 작은 번호만 노란색이 되도록 반복 안의 조건을 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L3-05" aria-label="L3-05 가운데 등대 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　n=8에서 기준 번호 바로 앞과 기준 번호의 색을 확인하세요.</aside></section>
 <section id="L3-06"><a class="top" href="#start">처음으로 ↑</a>
           <small>L3-06　·　반복문과 조건문</small><h3>뒤에서 두 번째</h3>
           <pre>from vpython import *
@@ -402,11 +427,12 @@ for i in range(n):
     else:
         paint = color.blue
     sphere(pos=vec(i-3,0,0), radius=0.4, color=paint)</pre>
-          <p><strong>읽기</strong><span>0번부터 시작합니다. 어떤 번호가 노란색이 되는지 반복 순서대로 짚어 보세요.</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 구의 수와 노란색 번호가 어떻게 달라질까요?</span></p>
+          <p><strong>읽기</strong><span>노란 등은 켜짐, 파란 등은 꺼짐입니다. 0번부터 마지막까지 i == n-2의 참과 거짓을 판단하세요. 노란 구의 번호를 나열하고 그중 하나의 x좌표도 말하세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 마지막 i와 노란 구의 번호를 예측하세요. 원본보다 노란 구가 몇 개 늘거나 줄까요?</span></p>
+          <p><strong>관찰</strong><span>예측과 대조해 마지막 두 칸의 번호와 색을 설명하세요. 번호와 화면의 x좌표도 구별하세요.</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 맨 끝 하나만 노란색이 되도록 반복 안의 조건을 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L3-06" aria-label="L3-06 뒤에서 두 번째 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　n=1과 n=9에서 마지막 번호를 직접 계산해 보세요.</aside></section>
 <section id="L3-07"><a class="top" href="#start">처음으로 ↑</a>
           <small>L3-07　·　반복문과 조건문</small><h3>네 칸 반복</h3>
           <pre>from vpython import *
@@ -418,11 +444,12 @@ for i in range(n):
     else:
         paint = color.blue
     sphere(pos=vec(i-3,0,0), radius=0.4, color=paint)</pre>
-          <p><strong>읽기</strong><span>0번부터 시작합니다. 어떤 번호가 노란색이 되는지 반복 순서대로 짚어 보세요.</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 구의 수와 노란색 번호가 어떻게 달라질까요?</span></p>
+          <p><strong>읽기</strong><span>노란 등은 켜짐, 파란 등은 꺼짐입니다. 0번부터 마지막까지 i % 4 &lt; 2의 참과 거짓을 판단하세요. 노란 구의 번호를 나열하고 그중 하나의 x좌표도 말하세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 마지막 i와 노란 구의 번호를 예측하세요. 원본보다 노란 구가 몇 개 늘거나 줄까요?</span></p>
+          <p><strong>관찰</strong><span>예측과 대조해 마지막 두 칸의 번호와 색을 설명하세요. 번호와 화면의 x좌표도 구별하세요.</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 네 칸 중 뒤의 두 칸만 노란색이 되도록 반복 안의 조건을 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L3-07" aria-label="L3-07 네 칸 반복 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　n=10일 때 마지막 두 칸도 켜야 할까요? 묶음 안 위치로 설명하세요.</aside></section>
 <section id="L3-08"><a class="top" href="#start">처음으로 ↑</a>
           <small>L3-08　·　반복문과 조건문</small><h3>구간 표시</h3>
           <pre>from vpython import *
@@ -434,11 +461,12 @@ for i in range(n):
     else:
         paint = color.blue
     sphere(pos=vec(i-3,0,0), radius=0.4, color=paint)</pre>
-          <p><strong>읽기</strong><span>0번부터 시작합니다. 어떤 번호가 노란색이 되는지 반복 순서대로 짚어 보세요.</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 구의 수와 노란색 번호가 어떻게 달라질까요?</span></p>
+          <p><strong>읽기</strong><span>노란 등은 켜짐, 파란 등은 꺼짐입니다. 0번부터 마지막까지 2 &lt;= i &lt;= 4의 참과 거짓을 판단하세요. 노란 구의 번호를 나열하고 그중 하나의 x좌표도 말하세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 마지막 i와 노란 구의 번호를 예측하세요. 원본보다 노란 구가 몇 개 늘거나 줄까요?</span></p>
+          <p><strong>관찰</strong><span>예측과 대조해 마지막 두 칸의 번호와 색을 설명하세요. 번호와 화면의 x좌표도 구별하세요.</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 1번부터 4번까지만 노란색이 되도록 반복 안의 조건을 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L3-08" aria-label="L3-08 구간 표시 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　n=6에서 0, 1, 4, 5번을 확인하세요. 네 번호를 고른 이유는 무엇인가요?</aside></section>
 <section id="L3-09"><a class="top" href="#start">처음으로 ↑</a>
           <small>L3-09　·　반복문과 조건문</small><h3>한 칸 건너 뛰기</h3>
           <pre>from vpython import *
@@ -450,11 +478,12 @@ for i in range(n):
     else:
         paint = color.blue
     sphere(pos=vec(i-3,0,0), radius=0.4, color=paint)</pre>
-          <p><strong>읽기</strong><span>0번부터 시작합니다. 어떤 번호가 노란색이 되는지 반복 순서대로 짚어 보세요.</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 구의 수와 노란색 번호가 어떻게 달라질까요?</span></p>
+          <p><strong>읽기</strong><span>노란 등은 켜짐, 파란 등은 꺼짐입니다. 0번부터 마지막까지 i != 3의 참과 거짓을 판단하세요. 노란 구의 번호를 나열하고 그중 하나의 x좌표도 말하세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 마지막 i와 노란 구의 번호를 예측하세요. 원본보다 노란 구가 몇 개 늘거나 줄까요?</span></p>
+          <p><strong>관찰</strong><span>예측과 대조해 마지막 두 칸의 번호와 색을 설명하세요. 번호와 화면의 x좌표도 구별하세요.</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 4번 이외의 번호만 노란색이 되도록 반복 안의 조건을 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L3-09" aria-label="L3-09 한 칸 건너 뛰기 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　n=4와 n=5 중 언제 처음 파란 등이 생겨야 할까요?</aside></section>
 <section id="L3-10"><a class="top" href="#start">처음으로 ↑</a>
           <small>L3-10　·　반복문과 조건문</small><h3>양쪽 두 칸</h3>
           <pre>from vpython import *
@@ -466,11 +495,12 @@ for i in range(n):
     else:
         paint = color.blue
     sphere(pos=vec(i-3,0,0), radius=0.4, color=paint)</pre>
-          <p><strong>읽기</strong><span>0번부터 시작합니다. 어떤 번호가 노란색이 되는지 반복 순서대로 짚어 보세요.</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 구의 수와 노란색 번호가 어떻게 달라질까요?</span></p>
+          <p><strong>읽기</strong><span>노란 등은 켜짐, 파란 등은 꺼짐입니다. 0번부터 마지막까지 i &lt; 2 or i &gt;= n-2의 참과 거짓을 판단하세요. 노란 구의 번호를 나열하고 그중 하나의 x좌표도 말하세요.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>n = 6</code>로 바꾼다고 생각하세요. 마지막 i와 노란 구의 번호를 예측하세요. 원본보다 노란 구가 몇 개 늘거나 줄까요?</span></p>
+          <p><strong>관찰</strong><span>예측과 대조해 마지막 두 칸의 번호와 색을 설명하세요. 번호와 화면의 x좌표도 구별하세요.</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 처음 두 칸만 노란색이 되도록 반복 안의 조건을 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L3-10" aria-label="L3-10 양쪽 두 칸 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　n=2와 n=6에서 처음 두 칸만 남았는지 비교하세요.</aside></section>
 <h2 id="L4">L4　사용자 정의 함수</h2>
 <section id="L4-01"><a class="top" href="#start">처음으로 ↑</a>
           <small>L4-01　·　사용자 정의 함수</small><h3>두 배 기둥</h3>
@@ -483,11 +513,12 @@ a = scale(1)
 b = scale(2)
 box(pos=vec(-1.5,0,0), size=vec(1,a,1), color=color.orange)
 box(pos=vec(1.5,0,0), size=vec(1,b,1), color=color.cyan)</pre>
-          <p><strong>읽기</strong><span>scale 함수의 반환 규칙은 ‘두 배’입니다. 두 호출에서 x와 반환값을 각각 말해 보세요.</span></p>
-          <p><strong>예측</strong><span>6줄을 <code>a = scale(2)</code>로 바꾼다고 생각하세요. 어느 호출의 반환값이 바뀌고 어떤 기둥에 반영될까요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 함수의 반환 규칙을 ‘1을 더한 값’로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>scale을 두 번 호출합니다. 각 호출의 x와 반환값을 주황색, 하늘색 기둥의 높이에 연결하세요.</span></p>
+          <p><strong>예측</strong><span>6줄을 <code>a = scale(2)</code>로 바꾼다고 생각하세요. 두 호출의 반환값을 예측하세요. 입력이 바뀌어도 높이가 같은 경우가 있나요?</span></p>
+          <p><strong>관찰</strong><span>실험의 a와 b를 다시 구해 두 기둥과 연결하세요. 예측할 때 놓친 연산이 있었나요?</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 두 호출은 유지하고 scale 함수가 입력보다 1 큰 값을 반환하도록 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L4-01" aria-label="L4-01 두 배 기둥 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　입력 1과 3 중 새 규칙과 원래 규칙의 차이를 보여 주는 입력을 고르세요.</aside></section>
 <section id="L4-02"><a class="top" href="#start">처음으로 ↑</a>
           <small>L4-02　·　사용자 정의 함수</small><h3>꼭대기 제한</h3>
           <pre>from vpython import *
@@ -499,11 +530,12 @@ a = cap(1)
 b = cap(2)
 box(pos=vec(-1.5,0,0), size=vec(1,a,1), color=color.orange)
 box(pos=vec(1.5,0,0), size=vec(1,b,1), color=color.cyan)</pre>
-          <p><strong>읽기</strong><span>cap 함수의 반환 규칙은 ‘최대 2’입니다. 두 호출에서 x와 반환값을 각각 말해 보세요.</span></p>
-          <p><strong>예측</strong><span>6줄을 <code>a = cap(2)</code>로 바꾼다고 생각하세요. 어느 호출의 반환값이 바뀌고 어떤 기둥에 반영될까요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 함수의 반환 규칙을 ‘최대 1.5’로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>cap을 두 번 호출합니다. 각 호출의 x와 반환값을 주황색, 하늘색 기둥의 높이에 연결하세요.</span></p>
+          <p><strong>예측</strong><span>6줄을 <code>a = cap(2)</code>로 바꾼다고 생각하세요. 두 호출의 반환값을 예측하세요. 입력이 바뀌어도 높이가 같은 경우가 있나요?</span></p>
+          <p><strong>관찰</strong><span>실험의 a와 b를 다시 구해 두 기둥과 연결하세요. 예측할 때 놓친 연산이 있었나요?</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 두 호출은 유지하고 cap 함수가 입력의 상한을 1.5로 제한한 값을 반환하도록 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L4-02" aria-label="L4-02 꼭대기 제한 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　입력 1, 1.5, 4로 상한의 아래와 경계와 위를 확인하세요.</aside></section>
 <section id="L4-03"><a class="top" href="#start">처음으로 ↑</a>
           <small>L4-03　·　사용자 정의 함수</small><h3>바닥 높이</h3>
           <pre>from vpython import *
@@ -515,11 +547,12 @@ a = floor_h(1)
 b = floor_h(2)
 box(pos=vec(-1.5,0,0), size=vec(1,a,1), color=color.orange)
 box(pos=vec(1.5,0,0), size=vec(1,b,1), color=color.cyan)</pre>
-          <p><strong>읽기</strong><span>floor_h 함수의 반환 규칙은 ‘최소 2’입니다. 두 호출에서 x와 반환값을 각각 말해 보세요.</span></p>
-          <p><strong>예측</strong><span>6줄을 <code>a = floor_h(2)</code>로 바꾼다고 생각하세요. 어느 호출의 반환값이 바뀌고 어떤 기둥에 반영될까요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 함수의 반환 규칙을 ‘최소 3’로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>floor_h을 두 번 호출합니다. 각 호출의 x와 반환값을 주황색, 하늘색 기둥의 높이에 연결하세요.</span></p>
+          <p><strong>예측</strong><span>6줄을 <code>a = floor_h(2)</code>로 바꾼다고 생각하세요. 두 호출의 반환값을 예측하세요. 입력이 바뀌어도 높이가 같은 경우가 있나요?</span></p>
+          <p><strong>관찰</strong><span>실험의 a와 b를 다시 구해 두 기둥과 연결하세요. 예측할 때 놓친 연산이 있었나요?</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 두 호출은 유지하고 floor_h 함수가 입력의 하한을 3으로 제한한 값을 반환하도록 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L4-03" aria-label="L4-03 바닥 높이 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　입력 2와 4를 넣어 높이를 3으로 고정한 코드와 비교하세요.</aside></section>
 <section id="L4-04"><a class="top" href="#start">처음으로 ↑</a>
           <small>L4-04　·　사용자 정의 함수</small><h3>가운데까지 거리</h3>
           <pre>from vpython import *
@@ -531,11 +564,12 @@ a = gap(1)
 b = gap(2)
 box(pos=vec(-1.5,0,0), size=vec(1,a,1), color=color.orange)
 box(pos=vec(1.5,0,0), size=vec(1,b,1), color=color.cyan)</pre>
-          <p><strong>읽기</strong><span>gap 함수의 반환 규칙은 ‘3과의 거리’입니다. 두 호출에서 x와 반환값을 각각 말해 보세요.</span></p>
-          <p><strong>예측</strong><span>6줄을 <code>a = gap(2)</code>로 바꾼다고 생각하세요. 어느 호출의 반환값이 바뀌고 어떤 기둥에 반영될까요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 함수의 반환 규칙을 ‘4와의 거리’로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>gap을 두 번 호출합니다. 각 호출의 x와 반환값을 주황색, 하늘색 기둥의 높이에 연결하세요.</span></p>
+          <p><strong>예측</strong><span>6줄을 <code>a = gap(2)</code>로 바꾼다고 생각하세요. 두 호출의 반환값을 예측하세요. 입력이 바뀌어도 높이가 같은 경우가 있나요?</span></p>
+          <p><strong>관찰</strong><span>실험의 a와 b를 다시 구해 두 기둥과 연결하세요. 예측할 때 놓친 연산이 있었나요?</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 두 호출은 유지하고 gap 함수가 입력과 4 사이의 거리를 반환하도록 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L4-04" aria-label="L4-04 가운데까지 거리 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　입력 2와 6에서 같은 높이가 나오는지 확인하세요.</aside></section>
 <section id="L4-05"><a class="top" href="#start">처음으로 ↑</a>
           <small>L4-05　·　사용자 정의 함수</small><h3>균등 분할</h3>
           <pre>from vpython import *
@@ -547,11 +581,12 @@ a = share(1)
 b = share(2)
 box(pos=vec(-1.5,0,0), size=vec(1,a,1), color=color.orange)
 box(pos=vec(1.5,0,0), size=vec(1,b,1), color=color.cyan)</pre>
-          <p><strong>읽기</strong><span>share 함수의 반환 규칙은 ‘절반’입니다. 두 호출에서 x와 반환값을 각각 말해 보세요.</span></p>
-          <p><strong>예측</strong><span>6줄을 <code>a = share(2)</code>로 바꾼다고 생각하세요. 어느 호출의 반환값이 바뀌고 어떤 기둥에 반영될까요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 함수의 반환 규칙을 ‘3분의 1’로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>share을 두 번 호출합니다. 각 호출의 x와 반환값을 주황색, 하늘색 기둥의 높이에 연결하세요.</span></p>
+          <p><strong>예측</strong><span>6줄을 <code>a = share(2)</code>로 바꾼다고 생각하세요. 두 호출의 반환값을 예측하세요. 입력이 바뀌어도 높이가 같은 경우가 있나요?</span></p>
+          <p><strong>관찰</strong><span>실험의 a와 b를 다시 구해 두 기둥과 연결하세요. 예측할 때 놓친 연산이 있었나요?</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 두 호출은 유지하고 share 함수가 입력의 3분의 1을 반환하도록 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L4-05" aria-label="L4-05 균등 분할 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　입력 6과 2를 각각 세 몫으로 나누고 다시 3배 해 보세요.</aside></section>
 <section id="L4-06"><a class="top" href="#start">처음으로 ↑</a>
           <small>L4-06　·　사용자 정의 함수</small><h3>평균 기둥</h3>
           <pre>from vpython import *
@@ -563,11 +598,12 @@ a = average(1)
 b = average(2)
 box(pos=vec(-1.5,0,0), size=vec(1,a,1), color=color.orange)
 box(pos=vec(1.5,0,0), size=vec(1,b,1), color=color.cyan)</pre>
-          <p><strong>읽기</strong><span>average 함수의 반환 규칙은 ‘2와의 평균’입니다. 두 호출에서 x와 반환값을 각각 말해 보세요.</span></p>
-          <p><strong>예측</strong><span>6줄을 <code>a = average(2)</code>로 바꾼다고 생각하세요. 어느 호출의 반환값이 바뀌고 어떤 기둥에 반영될까요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 함수의 반환 규칙을 ‘4와의 평균’로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>average을 두 번 호출합니다. 각 호출의 x와 반환값을 주황색, 하늘색 기둥의 높이에 연결하세요.</span></p>
+          <p><strong>예측</strong><span>6줄을 <code>a = average(2)</code>로 바꾼다고 생각하세요. 두 호출의 반환값을 예측하세요. 입력이 바뀌어도 높이가 같은 경우가 있나요?</span></p>
+          <p><strong>관찰</strong><span>실험의 a와 b를 다시 구해 두 기둥과 연결하세요. 예측할 때 놓친 연산이 있었나요?</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 두 호출은 유지하고 average 함수가 입력과 4의 평균을 반환하도록 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L4-06" aria-label="L4-06 평균 기둥 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　입력 2와 6의 결과가 각각 입력과 4 사이의 가운데인지 확인하세요.</aside></section>
 <section id="L4-07"><a class="top" href="#start">처음으로 ↑</a>
           <small>L4-07　·　사용자 정의 함수</small><h3>제곱 계단</h3>
           <pre>from vpython import *
@@ -579,11 +615,12 @@ a = square_h(1)
 b = square_h(2)
 box(pos=vec(-1.5,0,0), size=vec(1,a,1), color=color.orange)
 box(pos=vec(1.5,0,0), size=vec(1,b,1), color=color.cyan)</pre>
-          <p><strong>읽기</strong><span>square_h 함수의 반환 규칙은 ‘제곱’입니다. 두 호출에서 x와 반환값을 각각 말해 보세요.</span></p>
-          <p><strong>예측</strong><span>6줄을 <code>a = square_h(2)</code>로 바꾼다고 생각하세요. 어느 호출의 반환값이 바뀌고 어떤 기둥에 반영될까요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 함수의 반환 규칙을 ‘제곱의 절반’로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>square_h을 두 번 호출합니다. 각 호출의 x와 반환값을 주황색, 하늘색 기둥의 높이에 연결하세요.</span></p>
+          <p><strong>예측</strong><span>6줄을 <code>a = square_h(2)</code>로 바꾼다고 생각하세요. 두 호출의 반환값을 예측하세요. 입력이 바뀌어도 높이가 같은 경우가 있나요?</span></p>
+          <p><strong>관찰</strong><span>실험의 a와 b를 다시 구해 두 기둥과 연결하세요. 예측할 때 놓친 연산이 있었나요?</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 두 호출은 유지하고 square_h 함수가 입력을 제곱한 값의 절반을 반환하도록 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L4-07" aria-label="L4-07 제곱 계단 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　입력 4에서 제곱한 뒤 반으로 나누기와 반으로 나눈 뒤 제곱하기를 비교하세요.</aside></section>
 <section id="L4-08"><a class="top" href="#start">처음으로 ↑</a>
           <small>L4-08　·　사용자 정의 함수</small><h3>남은 길이</h3>
           <pre>from vpython import *
@@ -595,11 +632,12 @@ a = rest(1)
 b = rest(2)
 box(pos=vec(-1.5,0,0), size=vec(1,a,1), color=color.orange)
 box(pos=vec(1.5,0,0), size=vec(1,b,1), color=color.cyan)</pre>
-          <p><strong>읽기</strong><span>rest 함수의 반환 규칙은 ‘5에서 뺀 길이’입니다. 두 호출에서 x와 반환값을 각각 말해 보세요.</span></p>
-          <p><strong>예측</strong><span>6줄을 <code>a = rest(2)</code>로 바꾼다고 생각하세요. 어느 호출의 반환값이 바뀌고 어떤 기둥에 반영될까요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 함수의 반환 규칙을 ‘6에서 뺀 길이’로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>rest을 두 번 호출합니다. 각 호출의 x와 반환값을 주황색, 하늘색 기둥의 높이에 연결하세요.</span></p>
+          <p><strong>예측</strong><span>6줄을 <code>a = rest(2)</code>로 바꾼다고 생각하세요. 두 호출의 반환값을 예측하세요. 입력이 바뀌어도 높이가 같은 경우가 있나요?</span></p>
+          <p><strong>관찰</strong><span>실험의 a와 b를 다시 구해 두 기둥과 연결하세요. 예측할 때 놓친 연산이 있었나요?</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 두 호출은 유지하고 rest 함수가 6에서 입력을 뺀 값을 반환하도록 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L4-08" aria-label="L4-08 남은 길이 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　입력 1과 5에서 사용한 길이와 남은 길이를 합해 보세요.</aside></section>
 <section id="L4-09"><a class="top" href="#start">처음으로 ↑</a>
           <small>L4-09　·　사용자 정의 함수</small><h3>층 높이</h3>
           <pre>from vpython import *
@@ -611,11 +649,12 @@ a = lift(1)
 b = lift(2)
 box(pos=vec(-1.5,0,0), size=vec(1,a,1), color=color.orange)
 box(pos=vec(1.5,0,0), size=vec(1,b,1), color=color.cyan)</pre>
-          <p><strong>읽기</strong><span>lift 함수의 반환 규칙은 ‘0.5를 더한 값’입니다. 두 호출에서 x와 반환값을 각각 말해 보세요.</span></p>
-          <p><strong>예측</strong><span>6줄을 <code>a = lift(2)</code>로 바꾼다고 생각하세요. 어느 호출의 반환값이 바뀌고 어떤 기둥에 반영될까요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 함수의 반환 규칙을 ‘2를 더한 값’로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>lift을 두 번 호출합니다. 각 호출의 x와 반환값을 주황색, 하늘색 기둥의 높이에 연결하세요.</span></p>
+          <p><strong>예측</strong><span>6줄을 <code>a = lift(2)</code>로 바꾼다고 생각하세요. 두 호출의 반환값을 예측하세요. 입력이 바뀌어도 높이가 같은 경우가 있나요?</span></p>
+          <p><strong>관찰</strong><span>실험의 a와 b를 다시 구해 두 기둥과 연결하세요. 예측할 때 놓친 연산이 있었나요?</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 두 호출은 유지하고 lift 함수가 입력보다 2 큰 값을 반환하도록 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L4-09" aria-label="L4-09 층 높이 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　입력 2와 3에서 2를 더하는 식과 두 배로 만드는 식을 비교하세요.</aside></section>
 <section id="L4-10"><a class="top" href="#start">처음으로 ↑</a>
           <small>L4-10　·　사용자 정의 함수</small><h3>쌓이는 폭</h3>
           <pre>from vpython import *
@@ -627,11 +666,12 @@ a = span(1)
 b = span(2)
 box(pos=vec(-1.5,0,0), size=vec(1,a,1), color=color.orange)
 box(pos=vec(1.5,0,0), size=vec(1,b,1), color=color.cyan)</pre>
-          <p><strong>읽기</strong><span>span 함수의 반환 규칙은 ‘두 배에 1을 더한 값’입니다. 두 호출에서 x와 반환값을 각각 말해 보세요.</span></p>
-          <p><strong>예측</strong><span>6줄을 <code>a = span(2)</code>로 바꾼다고 생각하세요. 어느 호출의 반환값이 바뀌고 어떤 기둥에 반영될까요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 함수의 반환 규칙을 ‘두 배에서 1을 뺀 값’로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>span을 두 번 호출합니다. 각 호출의 x와 반환값을 주황색, 하늘색 기둥의 높이에 연결하세요.</span></p>
+          <p><strong>예측</strong><span>6줄을 <code>a = span(2)</code>로 바꾼다고 생각하세요. 두 호출의 반환값을 예측하세요. 입력이 바뀌어도 높이가 같은 경우가 있나요?</span></p>
+          <p><strong>관찰</strong><span>실험의 a와 b를 다시 구해 두 기둥과 연결하세요. 예측할 때 놓친 연산이 있었나요?</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 두 호출은 유지하고 span 함수가 입력의 두 배에서 1을 뺀 값을 반환하도록 고치세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L4-10" aria-label="L4-10 쌓이는 폭 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　입력 1과 3에서 원래 높이와 새 높이의 차를 구하세요.</aside></section>
 <h2 id="L5">L5　리스트와 정렬·탐색</h2>
 <section id="L5-01"><a class="top" href="#start">처음으로 ↑</a>
           <small>L5-01　·　리스트와 정렬·탐색</small><h3>버블 정렬 · 가장 큰 막대</h3>
@@ -646,11 +686,12 @@ for end in range(len(a)-1, 0, -1):
 for i in range(len(a)):
     h = a[i]
     box(pos=vec(i-2,h/2-3,0), size=vec(0.75,h,1), color=color.cyan)</pre>
-          <p><strong>읽기</strong><span>첫 회전 직후의 리스트와 맨 뒤에 놓이는 값을 설명하세요.</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>a = [2, 5, 3, 4, 1]</code>로 바꾼다고 생각하세요. 첫 회전 결과와 마지막 정렬 결과를 구분해 예측하세요.</span></p>
+          <p><strong>읽기</strong><span>첫 회전의 비교를 따라가 첫 출력 리스트를 구하세요. 맨 오른쪽에 어떤 값이 왜 자리 잡나요?</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>a = [2, 5, 3, 4, 1]</code>로 바꾼다고 생각하세요. 첫 출력에서 맨 오른쪽 값은 최댓값일까요, 최솟값일까요? 첫 출력과 최종 순서를 각각 말하세요.</span></p>
+          <p><strong>관찰</strong><span>첫 출력과 마지막 그림을 따로 대조하세요. 첫 회전에서 이미 확정된 위치와 그 근거를 설명하세요.</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 외부 반복을 한 회전만 실행해 중간 결과를 그리세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L5-01" aria-label="L5-01 버블 정렬 · 가장 큰 막대 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　[3,2,1,4,5]로 한 회전만 돌리세요. 아직 순서가 뒤집힌 이웃이 있나요?</aside></section>
 <section id="L5-02"><a class="top" href="#start">처음으로 ↑</a>
           <small>L5-02　·　리스트와 정렬·탐색</small><h3>선택 정렬 · 가장 작은 막대</h3>
           <pre>from vpython import *
@@ -666,11 +707,12 @@ for i in range(len(a)-1):
 for i in range(len(a)):
     h = a[i]
     box(pos=vec(i-2,h/2-3,0), size=vec(0.75,h,1), color=color.cyan)</pre>
-          <p><strong>읽기</strong><span>첫 회전 직후의 리스트와 맨 앞에 놓이는 값을 설명하세요.</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>a = [2, 5, 3, 4, 1]</code>로 바꾼다고 생각하세요. 첫 회전 결과와 마지막 정렬 결과를 구분해 예측하세요.</span></p>
+          <p><strong>읽기</strong><span>첫 회전의 비교를 따라가 첫 출력 리스트를 구하세요. 맨 왼쪽에 어떤 값이 왜 자리 잡나요?</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>a = [2, 5, 3, 4, 1]</code>로 바꾼다고 생각하세요. 첫 출력에서 맨 왼쪽 값은 최댓값일까요, 최솟값일까요? 첫 출력과 최종 순서를 각각 말하세요.</span></p>
+          <p><strong>관찰</strong><span>첫 출력과 마지막 그림을 따로 대조하세요. 첫 회전에서 이미 확정된 위치와 그 근거를 설명하세요.</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 외부 반복을 한 회전만 실행해 중간 결과를 그리세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L5-02" aria-label="L5-02 선택 정렬 · 가장 작은 막대 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　[3,2,1,4,5]에서 한 회전 뒤 어떤 두 위치만 교환됐나요? 출력 줄 수도 확인하세요.</aside></section>
 <section id="L5-03"><a class="top" href="#start">처음으로 ↑</a>
           <small>L5-03　·　리스트와 정렬·탐색</small><h3>버블 정렬 · 내림차순</h3>
           <pre>from vpython import *
@@ -684,11 +726,12 @@ for end in range(len(a)-1, 0, -1):
 for i in range(len(a)):
     h = a[i]
     box(pos=vec(i-2,h/2-3,0), size=vec(0.75,h,1), color=color.cyan)</pre>
-          <p><strong>읽기</strong><span>첫 회전 직후의 리스트와 맨 뒤에 놓이는 값을 설명하세요.</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>a = [2, 5, 3, 4, 1]</code>로 바꾼다고 생각하세요. 첫 회전 결과와 마지막 정렬 결과를 구분해 예측하세요.</span></p>
+          <p><strong>읽기</strong><span>첫 회전의 비교를 따라가 첫 출력 리스트를 구하세요. 맨 오른쪽에 어떤 값이 왜 자리 잡나요?</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>a = [2, 5, 3, 4, 1]</code>로 바꾼다고 생각하세요. 첫 출력에서 맨 오른쪽 값은 최댓값일까요, 최솟값일까요? 첫 출력과 최종 순서를 각각 말하세요.</span></p>
+          <p><strong>관찰</strong><span>첫 출력과 마지막 그림을 따로 대조하세요. 첫 회전에서 이미 확정된 위치와 그 근거를 설명하세요.</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 외부 반복을 한 회전만 실행해 중간 결과를 그리세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L5-03" aria-label="L5-03 버블 정렬 · 내림차순 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　[2,3,5,1,4]를 한 회전만 돌리면 5가 맨 앞까지 갈까요?</aside></section>
 <section id="L5-04"><a class="top" href="#start">처음으로 ↑</a>
           <small>L5-04　·　리스트와 정렬·탐색</small><h3>선택 정렬 · 내림차순</h3>
           <pre>from vpython import *
@@ -704,11 +747,12 @@ for i in range(len(a)-1):
 for i in range(len(a)):
     h = a[i]
     box(pos=vec(i-2,h/2-3,0), size=vec(0.75,h,1), color=color.cyan)</pre>
-          <p><strong>읽기</strong><span>첫 회전 직후의 리스트와 맨 앞에 놓이는 값을 설명하세요.</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>a = [2, 5, 3, 4, 1]</code>로 바꾼다고 생각하세요. 첫 회전 결과와 마지막 정렬 결과를 구분해 예측하세요.</span></p>
+          <p><strong>읽기</strong><span>첫 회전의 비교를 따라가 첫 출력 리스트를 구하세요. 맨 왼쪽에 어떤 값이 왜 자리 잡나요?</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>a = [2, 5, 3, 4, 1]</code>로 바꾼다고 생각하세요. 첫 출력에서 맨 왼쪽 값은 최댓값일까요, 최솟값일까요? 첫 출력과 최종 순서를 각각 말하세요.</span></p>
+          <p><strong>관찰</strong><span>첫 출력과 마지막 그림을 따로 대조하세요. 첫 회전에서 이미 확정된 위치와 그 근거를 설명하세요.</span></p>
           <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 외부 반복을 한 회전만 실행해 중간 결과를 그리세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L5-04" aria-label="L5-04 선택 정렬 · 내림차순 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　[2,3,5,1,4]에서 한 회전 뒤 2가 어디로 이동했는지 확인하세요.</aside></section>
 <section id="L5-05"><a class="top" href="#start">처음으로 ↑</a>
           <small>L5-05　·　리스트와 정렬·탐색</small><h3>첫 번째 일치</h3>
           <pre>from vpython import *
@@ -726,11 +770,12 @@ for i in range(len(a)):
     if i == found:
         paint = color.yellow
     box(pos=vec(i-2,a[i]/2-3,0), size=vec(0.75,a[i],1), color=paint)</pre>
-          <p><strong>읽기</strong><span>찾는 값과 같은 첫 원소는 몇 번인가요? 반복을 언제 멈추나요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>a = [1, 3, 4, 2, 5]</code>로 바꾼다고 생각하세요. 출력되는 인덱스와 노란 막대의 위치를 예측해 보세요.</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 탐색 조건을 a[i] &gt;= key 로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>찾는 값과 같은 첫 원소는 몇 번인가요? 반복을 언제 멈추나요? 번호는 0부터 셉니다.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>a = [1, 3, 4, 2, 5]</code>로 바꾼다고 생각하세요. 처음 조건을 만족하는 번호와 그 높이를 예측하세요. 찾지 못하면 무엇이 출력되고 어떤 색이 남나요?</span></p>
+          <p><strong>관찰</strong><span>출력 번호와 노란 막대를 대조하세요. 실제로 검사한 값들을 차례대로 말하고 탐색이 끝난 이유를 설명하세요.</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 처음 찾으면 멈추는 구조를 유지하세요. 3 이상인 첫 막대를 노란색으로 칠하고 그 번호를 출력하세요. 없으면 -1을 출력하고 모두 하늘색으로 남겨 두세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L5-05" aria-label="L5-05 첫 번째 일치 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　[4,3,3,2,1]에서 원래 코드와 수정한 코드가 고르는 위치를 비교하세요.</aside></section>
 <section id="L5-06"><a class="top" href="#start">처음으로 ↑</a>
           <small>L5-06　·　리스트와 정렬·탐색</small><h3>기준을 넘는 첫 막대</h3>
           <pre>from vpython import *
@@ -748,11 +793,12 @@ for i in range(len(a)):
     if i == found:
         paint = color.yellow
     box(pos=vec(i-2,a[i]/2-3,0), size=vec(0.75,a[i],1), color=paint)</pre>
-          <p><strong>읽기</strong><span>기준보다 큰 첫 원소는 몇 번인가요? 반복을 언제 멈추나요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>a = [1, 3, 4, 2, 5]</code>로 바꾼다고 생각하세요. 출력되는 인덱스와 노란 막대의 위치를 예측해 보세요.</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 탐색 조건을 a[i] &gt;= key 로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>기준보다 큰 첫 원소는 몇 번인가요? 반복을 언제 멈추나요? 번호는 0부터 셉니다.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>a = [1, 3, 4, 2, 5]</code>로 바꾼다고 생각하세요. 처음 조건을 만족하는 번호와 그 높이를 예측하세요. 찾지 못하면 무엇이 출력되고 어떤 색이 남나요?</span></p>
+          <p><strong>관찰</strong><span>출력 번호와 노란 막대를 대조하세요. 실제로 검사한 값들을 차례대로 말하고 탐색이 끝난 이유를 설명하세요.</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 처음 찾으면 멈추는 구조를 유지하세요. 3 이상인 첫 막대를 노란색으로 칠하고 그 번호를 출력하세요. 없으면 -1을 출력하고 모두 하늘색으로 남겨 두세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L5-06" aria-label="L5-06 기준을 넘는 첫 막대 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　[2,3,4,1,5]와 [2,2,1,1,2]에서 새 조건을 확인하세요.</aside></section>
 <section id="L5-07"><a class="top" href="#start">처음으로 ↑</a>
           <small>L5-07　·　리스트와 정렬·탐색</small><h3>첫 낮은 막대</h3>
           <pre>from vpython import *
@@ -770,11 +816,12 @@ for i in range(len(a)):
     if i == found:
         paint = color.yellow
     box(pos=vec(i-2,a[i]/2-3,0), size=vec(0.75,a[i],1), color=paint)</pre>
-          <p><strong>읽기</strong><span>기준보다 작은 첫 원소는 몇 번인가요? 반복을 언제 멈추나요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>a = [1, 3, 4, 2, 5]</code>로 바꾼다고 생각하세요. 출력되는 인덱스와 노란 막대의 위치를 예측해 보세요.</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 탐색 조건을 a[i] &lt;= key 로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>기준보다 작은 첫 원소는 몇 번인가요? 반복을 언제 멈추나요? 번호는 0부터 셉니다.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>a = [1, 3, 4, 2, 5]</code>로 바꾼다고 생각하세요. 처음 조건을 만족하는 번호와 그 높이를 예측하세요. 찾지 못하면 무엇이 출력되고 어떤 색이 남나요?</span></p>
+          <p><strong>관찰</strong><span>출력 번호와 노란 막대를 대조하세요. 실제로 검사한 값들을 차례대로 말하고 탐색이 끝난 이유를 설명하세요.</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 처음 찾으면 멈추는 구조를 유지하세요. 3 이하인 첫 막대를 노란색으로 칠하고 그 번호를 출력하세요. 없으면 -1을 출력하고 모두 하늘색으로 남겨 두세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L5-07" aria-label="L5-07 첫 낮은 막대 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　[5,3,2,1,4]에서 등호를 넣기 전과 후의 출력 번호를 비교하세요.</aside></section>
 <section id="L5-08"><a class="top" href="#start">처음으로 ↑</a>
           <small>L5-08　·　리스트와 정렬·탐색</small><h3>첫 짝수 찾기</h3>
           <pre>from vpython import *
@@ -791,11 +838,12 @@ for i in range(len(a)):
     if i == found:
         paint = color.yellow
     box(pos=vec(i-2,a[i]/2-3,0), size=vec(0.75,a[i],1), color=paint)</pre>
-          <p><strong>읽기</strong><span>값이 짝수인 첫 원소는 몇 번인가요? 반복을 언제 멈추나요?</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>a = [1, 3, 4, 2, 5]</code>로 바꾼다고 생각하세요. 출력되는 인덱스와 노란 막대의 위치를 예측해 보세요.</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 탐색 조건을 a[i] % 2 != 0 로 바꾸세요.</span></p>
+          <p><strong>읽기</strong><span>값이 짝수인 첫 원소는 몇 번인가요? 반복을 언제 멈추나요? 번호는 0부터 셉니다.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>a = [1, 3, 4, 2, 5]</code>로 바꾼다고 생각하세요. 처음 조건을 만족하는 번호와 그 높이를 예측하세요. 찾지 못하면 무엇이 출력되고 어떤 색이 남나요?</span></p>
+          <p><strong>관찰</strong><span>출력 번호와 노란 막대를 대조하세요. 실제로 검사한 값들을 차례대로 말하고 탐색이 끝난 이유를 설명하세요.</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 처음 찾으면 멈추는 구조를 유지하세요. 홀수인 첫 막대를 노란색으로 칠하고 그 번호를 출력하세요. 없으면 -1을 출력하고 모두 하늘색으로 남겨 두세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L5-08" aria-label="L5-08 첫 짝수 찾기 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　[2,4,1,3,5]에서 첫 홀수의 번호도 홀수인지 확인하세요.</aside></section>
 <section id="L5-09"><a class="top" href="#start">처음으로 ↑</a>
           <small>L5-09　·　리스트와 정렬·탐색</small><h3>최댓값 탐색</h3>
           <pre>from vpython import *
@@ -811,11 +859,12 @@ for i in range(len(a)):
     if i == best:
         paint = color.orange
     box(pos=vec(i-2,a[i]/2-3,0), size=vec(0.75,a[i],1), color=paint)</pre>
-          <p><strong>읽기</strong><span>best에는 막대 높이와 번호 중 무엇이 들어가나요? 바뀌는 과정을 설명하세요.</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>a = [2, 5, 4, 3, 1]</code>로 바꾼다고 생각하세요. 비교가 끝난 뒤 주황색으로 남는 막대는 무엇인가요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 같은 높이가 여러 개이면 마지막 것을 선택하세요.</span></p>
+          <p><strong>읽기</strong><span>best에는 막대 높이와 번호 중 무엇이 들어가나요? 바뀌는 과정을 설명하세요. 번호는 0부터 셉니다.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>a = [2, 5, 4, 3, 1]</code>로 바꾼다고 생각하세요. 마지막 best와 그 위치의 높이를 각각 예측하세요. 같은 높이를 만나면 후보가 바뀌나요?</span></p>
+          <p><strong>관찰</strong><span>출력 번호와 주황색 막대의 높이를 짝지으세요. 후보를 유지하거나 갱신한 비교 하나를 설명하세요.</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 최댓값이 여러 번 나오면 그중 마지막 위치를 출력하고 그 막대만 주황색으로 칠하세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L5-09" aria-label="L5-09 최댓값 탐색 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　[5,2,5,1,5]와 [5,4,3,2,1]에서 마지막 최댓값의 위치를 찾으세요.</aside></section>
 <section id="L5-10"><a class="top" href="#start">처음으로 ↑</a>
           <small>L5-10　·　리스트와 정렬·탐색</small><h3>최솟값 탐색</h3>
           <pre>from vpython import *
@@ -831,9 +880,10 @@ for i in range(len(a)):
     if i == best:
         paint = color.orange
     box(pos=vec(i-2,a[i]/2-3,0), size=vec(0.75,a[i],1), color=paint)</pre>
-          <p><strong>읽기</strong><span>best에는 막대 높이와 번호 중 무엇이 들어가나요? 바뀌는 과정을 설명하세요.</span></p>
-          <p><strong>예측</strong><span>3줄을 <code>a = [2, 5, 4, 3, 1]</code>로 바꾼다고 생각하세요. 비교가 끝난 뒤 주황색으로 남는 막대는 무엇인가요?</span></p>
-          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 같은 높이가 여러 개이면 마지막 것을 선택하세요.</span></p>
+          <p><strong>읽기</strong><span>best에는 막대 높이와 번호 중 무엇이 들어가나요? 바뀌는 과정을 설명하세요. 번호는 0부터 셉니다.</span></p>
+          <p><strong>예측</strong><span>3줄을 <code>a = [2, 5, 4, 3, 1]</code>로 바꾼다고 생각하세요. 마지막 best와 그 위치의 높이를 각각 예측하세요. 같은 높이를 만나면 후보가 바뀌나요?</span></p>
+          <p><strong>관찰</strong><span>출력 번호와 주황색 막대의 높이를 짝지으세요. 후보를 유지하거나 갱신한 비교 하나를 설명하세요.</span></p>
+          <p><strong>쓰기</strong><span>원본에서 다시 시작하세요. 최솟값이 여러 번 나오면 그중 마지막 위치를 출력하고 그 막대만 주황색으로 칠하세요.</span></p>
           <a class="practice" target="_blank" rel="noopener" href="https://greatsong.github.io/vpytest/?q=L5-10" aria-label="L5-10 최솟값 탐색 VPyTest에서 풀기 (새 탭)">VPyTest에서 풀기 <span aria-hidden="true">↗</span></a>
-          <aside>실행 전 생각과 실제 결과를 비교하세요. 어떤 코드를 근거로 삼았나요?</aside></section>
+          <aside>한 번 더 확인하기　[1,1,4,1,3]과 [1,2,3,4,5]에서 마지막 최솟값의 위치를 확인하세요.</aside></section>
 </main></html>
